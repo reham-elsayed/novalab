@@ -1,0 +1,1 @@
+-- TODO: Add the initial database schema and seed data.
